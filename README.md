@@ -1,5 +1,7 @@
 # pesentiCameraParcheggioApp
 
+> ⚠️ this repo is part of a group of repo that connect together so use to have a better understanding of the system before seeing this repo: https://github.com/Laaouatni/pesentiSmartParkingSystem
+
 Applicazione browser che usa la fotocamera dello smartphone per rilevare lo
 stato di nove posti auto e degli avvisi ai due cancelli del sistema di
 parcheggio Pesenti.
